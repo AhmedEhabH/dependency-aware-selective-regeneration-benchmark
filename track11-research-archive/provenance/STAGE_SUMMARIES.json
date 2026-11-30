@@ -1,0 +1,713 @@
+[
+  {
+    "archive": "T11_DJ13658_CLAUDE_COMPARISON_V14_20261124_SAFE_RESULT_292471fd70c0.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "f88753caf60c9e510d2a43cdaf6396c98c0b007cac7ecf262a28f5b8fbe5464e",
+    "summary": {
+      "confirmatory": false,
+      "phase": "finish",
+      "status": "CLAUDE_DEVELOPMENT_COMPARISON_COMPLETE"
+    }
+  },
+  {
+    "archive": "T11_DJ13658_FIRST_RMCSS_REPAIR_V12_20261124_SAFE_RESULT_a085f4da7fee.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "0fff7b43ad17dd29c23e9e098d7fe2bfe197dbfa73bab1186291bcbde030e1f8",
+    "summary": {
+      "confirmatory": false,
+      "new_model_posts": 1,
+      "status": "STOP_REVIEW",
+      "stop": "STOP_EVALUATOR_EXIT"
+    }
+  },
+  {
+    "archive": "T11_DJ13658_OFFLINE_EVAL_RECOVERY_V13_20261124_SAFE_RESULT_8cedeb3e4198.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "ca5065973690295829de0d59dfa4193753a1bfe48f19e7cd6c79f882495de231",
+    "summary": {
+      "confirmatory": false,
+      "new_model_posts": 0,
+      "status": "RESOLVED"
+    }
+  },
+  {
+    "archive": "T11_DJ13658_REPAIR_REQUEST_SEAL_V11_20261124_SAFE_RESULT_34b6145e99e7.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "6a2e84ee83d5521d474dd9d92127c440df79f9fce241038d95486c587ba9f16a",
+    "summary": {
+      "confirmatory": false,
+      "new_model_posts": 0,
+      "status": "REQUESTS_SEALED_GENERATOR_REVIEW_PENDING"
+    }
+  },
+  {
+    "archive": "T11_DJ13658_V15_COST_AUDIT_SAFE_RESULT_16e374d47bfb.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "771e699f521c133736d5404a32e57fa345199d49841ae0645653da6cfbbc85c7",
+    "summary": {
+      "new_model_posts": 0,
+      "status": "PINNED_RECEIPTS_AUDITED"
+    }
+  },
+  {
+    "archive": "T11_DJANGO_BASELINE_EXTENSION_V39_20261128_SAFE_RESULT_341ca4f934ca.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "f5dd387adf7d196ae98b9b7de445ccedb03c1c00e641e4bf077d7aafdfc05aa1",
+    "summary": {
+      "admission": "EXPLORATORY_ONLY",
+      "confirmatory": false,
+      "human_review": "NOT_PERFORMED",
+      "new_behavioral_test_runs": 0,
+      "new_model_posts": 0,
+      "status": "V39_144_HARD_REPAIR_REQUESTS_SEALED_EXPLORATORY_ONLY_NOT_AUTHORIZED",
+      "wall_seconds": 1529.3018431000019
+    }
+  },
+  {
+    "archive": "T11_DJANGO_BATCH_PREP_V17_20261126_SAFE_RESULT_b2e7be9b85d7.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "a73705bbb8916cbe0fc5c0f6392b8683d789ca0aa37a4e401bea642d8b5750d4",
+    "summary": {
+      "confirmatory": false,
+      "new_model_posts": 0,
+      "status": "BATCH_INPUTS_PREPARED_REVIEW_REQUIRED"
+    }
+  },
+  {
+    "archive": "T11_DJANGO_CONTROLLED_POLICY_DISPATCH_V44_20261130_SAFE_RESULT_0a6aa3687773.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "995f4625edbc16f1a53006d5ebb3c19c9e0b67ec5f5ba4232682023327f4b3dc",
+    "summary": {
+      "accepted_count": 0,
+      "admission": "EXPLORATORY_ONLY",
+      "automatic_retries": false,
+      "billing_complete": false,
+      "confirmatory": false,
+      "cumulative_attempt_locks": 0,
+      "dispatch_plan_sha256": "a7944cde1be39d81030fc3a7acb3385b9bc6980ab613f5784f1972d7069883d8",
+      "evaluation": "NOT_RUN",
+      "http_200_count": 0,
+      "http_429_count": 0,
+      "human_review": "NOT_PERFORMED",
+      "known_cost_usd": "0",
+      "ledger_sha256": "395346e05273cb644412561e672a40f64821ec878449e27df6d3f117764fe7a2",
+      "native_unrestricted_implemented": false,
+      "new_attempt_locks": 0,
+      "new_behavioral_test_runs": 0,
+      "phase": "paid",
+      "planning_budget_usd": "10",
+      "protocol_sha256": "d12ab6893b93553e57759363238c4ba97637a2a07cd002a97630f02d679db705",
+      "provider_fallback": false,
+      "remaining_after_reserve_usd": "10",
+      "source_plan_sha256": "a0a9c242bfe3fd173dbb6ff148ada0cc4d2a729e32c7098232c9ed035ca2033d",
+      "source_seal_sha256": "9855aa12e50d029ee910911b7e975a017635cbd6993c282693e9e37dd9a9866b",
+      "source_v43_sha256": "57c905c3d1382bd4060e311d68ffee5f85d1298ab0e73355f631291e8499c7c5",
+      "stage_cpu_seconds": 0.375,
+      "stage_wall_seconds": 0.9943765000025451,
+      "status": "STOP_REVIEW",
+      "stop": "STOP_ENDPOINT_UNAVAILABLE",
+      "unknown_cost_reserve_estimate_usd": "0",
+      "unsent_count": 108
+    }
+  },
+  {
+    "archive": "T11_DJANGO_EMBEDDING_EXECUTION_V19_20261126_SAFE_RESULT_c5fe70a30d97.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "622aa375bce1f5e7ea9756a6ed8b1fcdb4bc833688e2e4d772e923c016a277a1",
+    "summary": {
+      "admission": "DEVELOPMENT_ONLY",
+      "billing_complete": false,
+      "confirmatory": false,
+      "new_model_posts": 0,
+      "seal_sha256": "bcecb0583c6a79c3c5a944ec093e134bb1b0a5a1374503bc6613dd74d28d4fbc",
+      "status": "STOP_REVIEW",
+      "stop": "STOP_HTTP_429_NO_REPLAY"
+    }
+  },
+  {
+    "archive": "T11_DJANGO_EMBEDDING_RECOVERY_V19_1_20261126_SAFE_RESULT_3d19cb6a0df9.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "83d8e4b2696afeaa7944da90ed64e7445f00ada4762eaff1d08b22295619a33d",
+    "summary": {
+      "admission": "DEVELOPMENT_ONLY",
+      "billing_complete": false,
+      "confirmatory": false,
+      "new_model_posts": 0,
+      "seal_sha256": "bcecb0583c6a79c3c5a944ec093e134bb1b0a5a1374503bc6613dd74d28d4fbc",
+      "status": "STOP_REVIEW",
+      "stop": "STOP_HTTP_429_NEW_AUTH_REQUIRED"
+    }
+  },
+  {
+    "archive": "T11_DJANGO_EMBEDDING_RECOVERY_V19_2_20261126_SAFE_RESULT_c9106a2aa53b.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "541b40e097422ced0fae3ee2b84e7a60bbf226acdb2f278f6475649383d9d1e5",
+    "summary": {
+      "admission": "DEVELOPMENT_ONLY",
+      "billing_complete": false,
+      "confirmatory": false,
+      "ledger_sha256": "2d0abdc5736042628e6ad16e5223ad46fb565dbd982f584d2120392df7fdf182",
+      "new_model_posts": 0,
+      "seal_sha256": "bcecb0583c6a79c3c5a944ec093e134bb1b0a5a1374503bc6613dd74d28d4fbc",
+      "status": "STOP_REVIEW",
+      "stop": "STOP_HTTP_NON429_NO_REPLAY"
+    }
+  },
+  {
+    "archive": "T11_DJANGO_EMBEDDING_RECOVERY_V19_2_20261126_SAFE_RESULT_de8418e5afa5.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "4008efe58429535f9f3a810218821b799abf841d1115192b44bae4dc86c28119",
+    "summary": {
+      "admission": "DEVELOPMENT_ONLY",
+      "billing_complete": false,
+      "confirmatory": false,
+      "ledger_sha256": "2d0abdc5736042628e6ad16e5223ad46fb565dbd982f584d2120392df7fdf182",
+      "new_model_posts": 0,
+      "seal_sha256": "bcecb0583c6a79c3c5a944ec093e134bb1b0a5a1374503bc6613dd74d28d4fbc",
+      "status": "STOP_REVIEW",
+      "stop": "STOP_CONSECUTIVE_429_STOP"
+    }
+  },
+  {
+    "archive": "T11_DJANGO_EMBEDDING_RECOVERY_V19_3_20261126_SAFE_RESULT_0172e04df7a7.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "89e686015e2f3998d8beb0e27ec6eee208ca02d99a2997b3a4f01321240eee8c",
+    "summary": {
+      "admission": "DEVELOPMENT_ONLY",
+      "billing_complete": false,
+      "confirmatory": false,
+      "ledger_sha256": "bff42e9056102acd46b21575fece2b790437c3a6d0dcf041f44be8062784c1d5",
+      "new_model_posts": 0,
+      "seal_sha256": "bcecb0583c6a79c3c5a944ec093e134bb1b0a5a1374503bc6613dd74d28d4fbc",
+      "status": "UNSENT_COMPLETE_QUARANTINE_REVIEW_REQUIRED"
+    }
+  },
+  {
+    "archive": "T11_DJANGO_EMBEDDING_RECOVERY_V19_4_20261126_SAFE_RESULT_af180103bd7f.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "424c188ab10bc830eda63e5a81a4143bce007e9840994a09d73e81697b4ceed1",
+    "summary": {
+      "admission": "DEVELOPMENT_ONLY",
+      "billing_complete": false,
+      "confirmatory": false,
+      "ledger_sha256": "3f70d47a26225b582ece9813936bf7c00af67fafbeb6fc501bdf33f372d632d7",
+      "new_model_posts": 0,
+      "seal_sha256": "bcecb0583c6a79c3c5a944ec093e134bb1b0a5a1374503bc6613dd74d28d4fbc",
+      "status": "429_PASS_REVIEW_REQUIRED"
+    }
+  },
+  {
+    "archive": "T11_DJANGO_EMBEDDING_RECOVERY_V19_5_20261126_SAFE_RESULT_477e4d478e52.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "b39ad87ad8357cdcc83903815bc34d54a38d55bdba643bf0055a998642d96fd0",
+    "summary": {
+      "admission": "DEVELOPMENT_ONLY",
+      "billing_complete": false,
+      "confirmatory": false,
+      "ledger_sha256": "fd1084e3f7c3cae2f400897d638e7d709bf081cc90dab0438a233f225df5cfe2",
+      "new_model_posts": 0,
+      "seal_sha256": "bcecb0583c6a79c3c5a944ec093e134bb1b0a5a1374503bc6613dd74d28d4fbc",
+      "status": "STOP_REVIEW",
+      "stop": "STOP_HTTP_429_NO_REPLAY"
+    }
+  },
+  {
+    "archive": "T11_DJANGO_EMBEDDING_RECOVERY_V19_6_20261126_SAFE_RESULT_de0673cc0ad7.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "cd462d22c8756a90513c9fe65310f90d78ba9666e7f4e31637dec9cafa3edc12",
+    "summary": {
+      "admission": "DEVELOPMENT_ONLY",
+      "billing_complete": false,
+      "confirmatory": false,
+      "ledger_sha256": "acad0c1518182d7f37eab2cc54a4c9e207025221a01fc6e217f8e0515f9aa3ca",
+      "new_model_posts": 0,
+      "seal_sha256": "bcecb0583c6a79c3c5a944ec093e134bb1b0a5a1374503bc6613dd74d28d4fbc",
+      "status": "EMBEDDINGS_COMPLETE_DEVELOPMENT_ONLY_BILLING_PENDING"
+    }
+  },
+  {
+    "archive": "T11_DJANGO_EXPLORATORY_PROTOCOL_V33_20261128_SAFE_RESULT_f3b44675b059.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "2480d5af96c7bb8bfa89115bf6d49e69f77c097a407a32e0ac82bfee55b41835",
+    "summary": {
+      "admission": "EXPLORATORY_PROTOCOL_ONLY",
+      "confirmatory": false,
+      "new_behavioral_test_runs": 0,
+      "new_model_posts": 0,
+      "protocol_sha256": "d3dbf1e41c495ab6196138143032548d92e0e3fdd3c760d68a678ddc1e79f131",
+      "status": "EXPLORATORY_PROTOCOL_FROZEN_EMBEDDING_DISPATCH_NOT_AUTHORIZED",
+      "wall_seconds": 29.518574000001536
+    }
+  },
+  {
+    "archive": "T11_DJANGO_FINAL_EVIDENCE_AUDIT_V24_1_20261127_SAFE_RESULT_82329710c377.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "998cbf47326afa9fa6c794f4185178223b93fa17d349260b365dbc25e09dad17",
+    "summary": {
+      "admission": "DEVELOPMENT_ONLY",
+      "billing_complete": false,
+      "confirmatory": false,
+      "new_behavioral_test_runs": 0,
+      "new_model_posts": 0,
+      "status": "EVIDENCE_REPLAY_AND_REGRADE_COMPLETE_DEVELOPMENT_ONLY",
+      "wall_seconds": 2706.1472785000005
+    }
+  },
+  {
+    "archive": "T11_DJANGO_FINAL_EVIDENCE_AUDIT_V24_20261126_SAFE_RESULT_4ee5b4225bce.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "dbf62870319ffff73c7e2cc1efe50459f84a2e3b2db36d9fdf77665e826a439d",
+    "summary": {
+      "admission": "DEVELOPMENT_ONLY",
+      "billing_complete": false,
+      "confirmatory": false,
+      "new_behavioral_test_runs": 0,
+      "new_model_posts": 0,
+      "status": "STOP_REVIEW",
+      "stop": "STOP_COMMAND_EXIT_1",
+      "wall_seconds": 501.91944719999447
+    }
+  },
+  {
+    "archive": "T11_DJANGO_FRESH_ADMISSION_GATE_V32_20261128_SAFE_RESULT_3570a14162a4.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "bb2a5eaf2d220b88cb2f1e00f099b87633d96434bc168b9e7a58a882c5ba8c44",
+    "summary": {
+      "admission": "NOT_ADMITTED",
+      "confirmatory": false,
+      "new_behavioral_test_runs": 0,
+      "new_model_posts": 0,
+      "status": "INDEPENDENT_REVIEW_PENDING"
+    }
+  },
+  {
+    "archive": "T11_DJANGO_FRESH_BEHAVIORAL_EVAL_V41_20261129_SAFE_RESULT_a1da4ac44e91.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "d2a96b1726f947c3e2fceacfee73ee3293412e3dceeefaa83ad73f1cc2908915",
+    "summary": {
+      "admission": "EXPLORATORY_ONLY",
+      "billing_complete": false,
+      "confirmatory": false,
+      "graded_count": 107,
+      "human_review": "NOT_PERFORMED",
+      "new_behavioral_test_runs": null,
+      "new_model_posts": 0,
+      "source_plan_sha256": "3f43eeaaa635366a3b939fe07f88001225e8d6e7fd53feb263f622b44eb39510",
+      "stage_wall_seconds": 9031.8624474,
+      "status": "V41_144_REPAIR_OUTCOMES_EVALUATED_EXPLORATORY_ONLY",
+      "terminal_count": 144
+    }
+  },
+  {
+    "archive": "T11_DJANGO_FRESH_COHORT_ADMISSION_V27_20261127_SAFE_RESULT_5436e3328aef.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "89cdd605f85271dd9a9f911eb6dcde65f88a8198b747fc7c04f2e2feac4118ad",
+    "summary": {
+      "admission": "NOT_ADMITTED",
+      "confirmatory": false,
+      "new_behavioral_test_runs": 0,
+      "new_model_posts": 0,
+      "status": "FRESH_COHORT_IDENTITY_REVIEW_REQUIRED",
+      "wall_seconds": 315.1576993999988
+    }
+  },
+  {
+    "archive": "T11_DJANGO_FRESH_COHORT_REVIEW_V28_20261127_SAFE_RESULT_d9bd81a88ea5.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "cc95d991427c4e11216016e3d3dcdd7562ec38c9e650ed5e79d58ec2d2506550",
+    "summary": {
+      "admission": "NOT_ADMITTED",
+      "confirmatory": false,
+      "new_behavioral_test_runs": 0,
+      "new_model_posts": 0,
+      "status": "FOCUSED_IDENTITY_REVIEW_COMPLETE_OWNER_DECISION_REQUIRED",
+      "wall_seconds": 1707.7360703000013
+    }
+  },
+  {
+    "archive": "T11_DJANGO_FRESH_CONTROLS_V30_20261128_SAFE_RESULT_006209ce3d1f.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "ba830038a87b802bfb5ec151b9a9206be793a0945fec462fd39c10e03de93f09",
+    "summary": {
+      "admission": "NOT_ADMITTED",
+      "confirmatory": false,
+      "new_behavioral_test_runs": 36,
+      "new_model_posts": 0,
+      "status": "FRESH_CONTROLS_QUALIFIED_INDEPENDENT_REVIEW_REQUIRED",
+      "wall_seconds": 7211.098298500001
+    }
+  },
+  {
+    "archive": "T11_DJANGO_FRESH_EMBEDDING_EXECUTION_V34_20261128_SAFE_RESULT_dbe31a2a87bf.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "cf6b59a3c8a2a79959e5f44c7a0403f31a6b79a652215e958b1d40b03e417d10",
+    "summary": {
+      "admission": "EXPLORATORY_ONLY",
+      "billing_complete": false,
+      "confirmatory": false,
+      "human_review": "NOT_PERFORMED",
+      "new_behavioral_test_runs": 0,
+      "new_model_posts": 0,
+      "protocol_sha256": "d3dbf1e41c495ab6196138143032548d92e0e3fdd3c760d68a678ddc1e79f131",
+      "status": "FRESH_EMBEDDINGS_COMPLETE_EXPLORATORY_ONLY_BILLING_PENDING",
+      "wall_seconds": 2024.8930427000014
+    }
+  },
+  {
+    "archive": "T11_DJANGO_FRESH_INPUT_PREP_V29_20261127_SAFE_RESULT_e93c8c1d0dc6.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "76344a8a7c7f75c9c42ed35929aa544dbd7114a8646f0ba64f730e5e5b139f9e",
+    "summary": {
+      "admission": "NOT_ADMITTED",
+      "confirmatory": false,
+      "new_behavioral_test_runs": 0,
+      "new_model_posts": 0,
+      "status": "FRESH_INPUTS_PREPARED_QUALIFICATION_REQUIRED",
+      "wall_seconds": 613.2035488999973
+    }
+  },
+  {
+    "archive": "T11_DJANGO_FRESH_OFFLINE_SIGNALS_V35_20261128_SAFE_RESULT_a3f8a93051e6.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "b19f0573e70cef682404854d2f21b4807b36e5780997553990ebbf0d75a29c86",
+    "summary": {
+      "admission": "EXPLORATORY_ONLY",
+      "billing_complete": false,
+      "confirmatory": false,
+      "human_review": "NOT_PERFORMED",
+      "new_behavioral_test_runs": 0,
+      "new_model_posts": 0,
+      "protocol_sha256": "d3dbf1e41c495ab6196138143032548d92e0e3fdd3c760d68a678ddc1e79f131",
+      "status": "FRESH_OFFLINE_SIGNALS_COMPLETE_SIP_SEALED_EXPLORATORY_ONLY",
+      "wall_seconds": 158.38811749999877
+    }
+  },
+  {
+    "archive": "T11_DJANGO_FRESH_REPAIR_DISPATCH_V40_1_20261128_SAFE_RESULT_4af66af9566c.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "7ca6f9ea23c52d2e5f09b715e3d3e2b3ce1f4096879478e22dbcc9749b07bcc2",
+    "summary": {
+      "accepted_count": 125,
+      "admission": "EXPLORATORY_ONLY",
+      "billing_complete": false,
+      "confirmatory": false,
+      "cumulative_attempt_locks": 126,
+      "evaluation": "NOT_RUN",
+      "http_200_count": 125,
+      "human_review": "NOT_PERFORMED",
+      "known_cost_usd": "4.3555888",
+      "ledger_sha256": "e3e393a77530c42dc7e92b79c4bad6d49654e0d4c7d8ae88a7e2ecab66669b1c",
+      "new_attempt_locks": 126,
+      "new_behavioral_test_runs": 0,
+      "phase": "paid",
+      "plan_sha256": "3f43eeaaa635366a3b939fe07f88001225e8d6e7fd53feb263f622b44eb39510",
+      "planning_budget_usd": "10",
+      "remaining_after_reserve_usd": "5.6177975",
+      "stage_cpu_seconds": 23.078125,
+      "stage_wall_seconds": 3762.8525741999983,
+      "status": "STOP_REVIEW",
+      "stop": "STOP_UNRESOLVED_ATTEMPT_NO_REPLAY",
+      "unknown_cost_reserve_estimate_usd": "0.0266137",
+      "unsent_count": 18
+    }
+  },
+  {
+    "archive": "T11_DJANGO_FRESH_REPAIR_PREFLIGHT_V38_20261128_SAFE_RESULT_099b52f6f5f8.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "03be1224e4737027cb83a1ff48abb457d8112d9510bc562db44bad03e87165ca",
+    "summary": {
+      "admission": "EXPLORATORY_ONLY",
+      "billing_complete": false,
+      "confirmatory": false,
+      "human_review": "NOT_PERFORMED",
+      "new_behavioral_test_runs": 0,
+      "new_model_posts": 0,
+      "protocol_sha256": "d3dbf1e41c495ab6196138143032548d92e0e3fdd3c760d68a678ddc1e79f131",
+      "status": "FRESH_SELECTION_EVALUATED_72_REPAIR_REQUESTS_SEALED_EXPLORATORY_ONLY",
+      "wall_seconds": 2191.4394638000012
+    }
+  },
+  {
+    "archive": "T11_DJANGO_FRESH_REUSE_PREFLIGHT_V31_20261128_SAFE_RESULT_001f6f875939.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "e06035ae8d9d064af34213baff7c6f9becaa19ee23e553d73857a9f020e300c1",
+    "summary": {
+      "admission": "NOT_ADMITTED",
+      "billing_complete": false,
+      "confirmatory": false,
+      "new_behavioral_test_runs": 0,
+      "new_model_posts": 0,
+      "status": "FRESH_REUSE_PLAN_SEALED_REVIEW_REQUIRED",
+      "wall_seconds": 863.5143048000009
+    }
+  },
+  {
+    "archive": "T11_DJANGO_FRESH_SIP_RECOVERY_V37_20261128_SAFE_RESULT_ad55fb72f291.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "b5dd81a6742309bf5b5bc48df7dc8656e0b6c4c76bc6df84d8fec37162ed5274",
+    "summary": {
+      "admission": "EXPLORATORY_ONLY",
+      "billing_complete": false,
+      "confirmatory": false,
+      "http_200_count": 18,
+      "human_review": "NOT_PERFORMED",
+      "ledger_sha256": "73b24caaa89136b0a723e854853078ab8cd3a86e1810124522a93235c6ce062f",
+      "new_behavioral_test_runs": 0,
+      "phase": "finalize",
+      "protocol_sha256": "d3dbf1e41c495ab6196138143032548d92e0e3fdd3c760d68a678ddc1e79f131",
+      "stage_cpu_seconds": 2.5625,
+      "stage_wall_seconds": 3.973300699999527,
+      "status": "FRESH_SIP_RMCSS_COMPLETE_EXPLORATORY_ONLY",
+      "stop": null
+    }
+  },
+  {
+    "archive": "T11_DJANGO_FRESH_SIP_RMCSS_TELEMETRY_V36_20261128_SAFE_RESULT_b22b1d95f3f3.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "560283af90ceee014272a197bffebff287192f8818bda0077e5cdab7a70e5653",
+    "summary": {
+      "admission": "EXPLORATORY_ONLY",
+      "billing_complete": false,
+      "confirmatory": false,
+      "cumulative_attempt_locks": 5,
+      "http_200_count": 4,
+      "human_review": "NOT_PERFORMED",
+      "ledger_sha256": "1cd8c4f92b2733a8a6fd51850e43032f864af1be8e5e224be54f13b5b34e5319",
+      "new_behavioral_test_runs": 0,
+      "new_model_posts": 5,
+      "protocol_sha256": "d3dbf1e41c495ab6196138143032548d92e0e3fdd3c760d68a678ddc1e79f131",
+      "stage_cpu_seconds": 0.421875,
+      "stage_wall_seconds": 133.23419999999896,
+      "status": "SIP_DISPATCH_STOP_REVIEW",
+      "stop": "STOP_HTTP_OR_OVERSIZE_NO_REPLAY"
+    }
+  },
+  {
+    "archive": "T11_DJANGO_OFFLINE_SIGNALS_V20_20261126_SAFE_RESULT_0942a11ab5a1.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "fface2bc0c05255e3299a64548481b432b423b4662a16fb7ddcc8dfb6c7f8f79",
+    "summary": {
+      "admission": "DEVELOPMENT_ONLY",
+      "billing_complete": false,
+      "confirmatory": false,
+      "new_model_posts": 0,
+      "status": "OFFLINE_SIGNALS_COMPLETE_SIP_SEALED_DEVELOPMENT_ONLY",
+      "wall_seconds": 202.1264372000005
+    }
+  },
+  {
+    "archive": "T11_DJANGO_POLICY_PREFLIGHT_V43_20261130_SAFE_RESULT_2b8ad5e56513.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "8576bcce75b7fcf42eeba2b521fc67abf8d2189e4ca93aae3ab2e815ada64e84",
+    "summary": {
+      "admission": "EXPLORATORY_ONLY",
+      "client_cpu_seconds": 7.78125,
+      "confirmatory": false,
+      "context_screen_pass_count": 108,
+      "historical_full_guard_usd": "33.5045786",
+      "human_review": "NOT_PERFORMED",
+      "native_unrestricted_implemented": false,
+      "new_behavioral_test_runs": 0,
+      "new_docker_runs": 0,
+      "new_model_posts": 0,
+      "plan_sha256": "a0a9c242bfe3fd173dbb6ff148ada0cc4d2a729e32c7098232c9ed035ca2033d",
+      "planned_requests": 108,
+      "protocol_sha256": "d12ab6893b93553e57759363238c4ba97637a2a07cd002a97630f02d679db705",
+      "seal_sha256": "9855aa12e50d029ee910911b7e975a017635cbd6993c282693e9e37dd9a9866b",
+      "status": "V43_108_CONTROLLED_POLICY_REQUESTS_SEALED_NOT_AUTHORIZED",
+      "wall_seconds": 46.62588979999964
+    }
+  },
+  {
+    "archive": "T11_DJANGO_RECOVERY_PREFLIGHT_V25_1_20261127_SAFE_RESULT_2ee179296ddc.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "87fc2dbdeed3cdb508313b58e21ab3eff9bac8afe9267c8b4f1aa55d73cfbe9a",
+    "summary": {
+      "admission": "DEVELOPMENT_ONLY",
+      "billing_complete": false,
+      "confirmatory": false,
+      "new_behavioral_test_runs": 0,
+      "new_model_posts": 0,
+      "status": "RECOVERY_POLICY_SEALS_READY_DEVELOPMENT_ONLY",
+      "wall_seconds": 18.8355584000019
+    }
+  },
+  {
+    "archive": "T11_DJANGO_RECOVERY_SYMBOL_PREFLIGHT_V26_20261127_SAFE_RESULT_bf4d7d0791e5.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "8d794c410bf2d42ef673f8c528ca20a85804b8bdb9097da98b53acf574608c39",
+    "summary": {
+      "admission": "DEVELOPMENT_ONLY",
+      "billing_complete": false,
+      "confirmatory": false,
+      "new_behavioral_test_runs": 0,
+      "new_model_posts": 0,
+      "status": "SYMBOL_PREFLIGHT_COMPLETE_DEVELOPMENT_ONLY",
+      "wall_seconds": 22.937015200001042
+    }
+  },
+  {
+    "archive": "T11_DJANGO_REPAIR_EXECUTION_V23_20261126_SAFE_RESULT_c4e1131c9e0b.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "72928c841cab587bab93f4a3d5194f400e68e249f9e2088a239ce8739aec3b62",
+    "summary": {
+      "admission": "DEVELOPMENT_ONLY",
+      "billing_complete": false,
+      "confirmatory": false,
+      "known_cost_usd": "2.2608946",
+      "ledger_sha256": "e706c18a83f8752eb8a1ff852484711b7bdf39fd213d67c39d7484b46bc528b0",
+      "new_model_posts": 0,
+      "phase": "finish",
+      "plan_sha256": "b052544b6f83eda88070065d2036ea95b25f770304450673fa953437b27b2308",
+      "status": "REPAIR_BATCH_EVALUATED_DEVELOPMENT_ONLY",
+      "unsent_count": 0,
+      "wall_seconds": 3376.2382775000005
+    }
+  },
+  {
+    "archive": "T11_DJANGO_REPAIR_PREFLIGHT_V22_20261126_SAFE_RESULT_036c0b455326.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "7ac941a0185789e649209760fc6c2393a894ed9d0895da870bd02d784c222667",
+    "summary": {
+      "admission": "DEVELOPMENT_ONLY",
+      "billing_complete": false,
+      "confirmatory": false,
+      "new_model_posts": 0,
+      "status": "REPAIR_REQUESTS_SEALED_CONTROLS_QUALIFIED_DEVELOPMENT_ONLY",
+      "wall_seconds": 10170.310242199994
+    }
+  },
+  {
+    "archive": "T11_DJANGO_REPAIR_RATE_RECOVERY_V40_2_20261128_SAFE_RESULT_3acfa56431dc.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "c6c19b0d722588fa7925a0efc422f957413bb6007206582020cc9e26bcd79ae7",
+    "summary": {
+      "accepted_count": 144,
+      "admission": "EXPLORATORY_ONLY",
+      "billing_complete": false,
+      "confirmatory": false,
+      "evaluation": "NOT_RUN",
+      "http_200_count": 144,
+      "human_review": "NOT_PERFORMED",
+      "known_cost_usd": "4.8370357",
+      "ledger_sha256": "06a465bc7209e826b245bd2e126b083b0141e395218d7c8f96e1c6b9c758d177",
+      "new_attempt_locks": 14,
+      "new_behavioral_test_runs": 0,
+      "phase": "paid",
+      "plan_sha256": "3f43eeaaa635366a3b939fe07f88001225e8d6e7fd53feb263f622b44eb39510",
+      "planning_budget_usd": "10",
+      "remaining_after_reserve_usd": "5.1363506",
+      "stage_cpu_seconds": 9.0,
+      "stage_wall_seconds": 948.5728802000012,
+      "status": "V40_2_144_REPAIR_RESPONSES_COMPLETE_EXPLORATORY_ONLY",
+      "stop": null,
+      "unknown_cost_reserve_estimate_usd": "0.0266137",
+      "unsent_count": 0
+    }
+  },
+  {
+    "archive": "T11_DJANGO_REPAIR_RATE_RECOVERY_V40_2_20261128_SAFE_RESULT_d3c6db71f840.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "7f6f928fc2ca4b102d149b0e09c05dbd651e15ae7072d04746505000890dc1fe",
+    "summary": {
+      "accepted_count": 125,
+      "admission": "EXPLORATORY_ONLY",
+      "billing_complete": false,
+      "confirmatory": false,
+      "evaluation": "NOT_RUN",
+      "http_200_count": 125,
+      "human_review": "NOT_PERFORMED",
+      "known_cost_usd": "4.3555888",
+      "ledger_sha256": "04385b8455d06eb68ed5ff1e98556f09f2e1c2811c8374c083660a306b04eca0",
+      "new_attempt_locks": 0,
+      "new_behavioral_test_runs": 0,
+      "phase": "preflight",
+      "plan_sha256": "3f43eeaaa635366a3b939fe07f88001225e8d6e7fd53feb263f622b44eb39510",
+      "planning_budget_usd": "10",
+      "remaining_after_reserve_usd": "5.6177975",
+      "stage_cpu_seconds": 6.0,
+      "stage_wall_seconds": 22.17809649999981,
+      "status": "READY_NOT_AUTHORIZED",
+      "stop": null,
+      "unknown_cost_reserve_estimate_usd": "0.0266137",
+      "unsent_count": 19
+    }
+  },
+  {
+    "archive": "T11_DJANGO_REPAIR_RATE_RECOVERY_V40_2_20261128_SAFE_RESULT_d3f74a0e1f3c.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "8eff9f1288d470818554b214afc5d52fb9c4fecf07d969b3f681c5ec5f8739a4",
+    "summary": {
+      "admission": "EXPLORATORY_ONLY",
+      "billing_complete": false,
+      "confirmatory": false,
+      "evaluation": "NOT_RUN",
+      "human_review": "NOT_PERFORMED",
+      "new_behavioral_test_runs": 0,
+      "phase": "preflight",
+      "planning_budget_usd": "10",
+      "stage_cpu_seconds": 3.4375,
+      "stage_wall_seconds": 3.460516999999527,
+      "status": "STOP_REVIEW",
+      "stop": "STOP_SESSION_ACTIVE"
+    }
+  },
+  {
+    "archive": "T11_DJANGO_REPLICATION_V16_1_20261126_SAFE_RESULT_2b1aae6dad84.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "be605349ef9b6fc5a61fd624ebd457ed6ed9f5a5bbbc89d75abdb38dbf65205a",
+    "summary": {
+      "confirmatory": false,
+      "new_model_posts": 0,
+      "status": "REPLICATION_ROSTER_SEALED"
+    }
+  },
+  {
+    "archive": "T11_DJANGO_REUSE_PLAN_V18_1_20261126_SAFE_RESULT_d214e77eac80.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "2777c2039f71e059868d106c9d352ba62789ac0a8a45e6a2df7f8e95f7cd03a5",
+    "summary": {
+      "admission": "DEVELOPMENT_PLANNING_ONLY_NOT_AUTHORIZED",
+      "confirmatory": false,
+      "new_model_posts": 0,
+      "status": "STOP_REVIEW",
+      "stop": "STOP_FULL_K_COUNT_OR_TOP5_DRIFT"
+    }
+  },
+  {
+    "archive": "T11_DJANGO_REUSE_PLAN_V18_20261126_SAFE_RESULT_1c2dd6c8a2dc.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "1a9d31a372369569e1234a938daef189c34a59d65099a319d300fe6ce6560844",
+    "summary": {
+      "confirmatory": false,
+      "new_model_posts": 0,
+      "status": "STOP_REVIEW",
+      "stop": "STOP_FULL_RANKING_UNIVERSE_UNAVAILABLE_OR_AMBIGUOUS"
+    }
+  },
+  {
+    "archive": "T11_DJANGO_REUSE_PLAN_V18_2_20261126_SAFE_RESULT_6524e87aad24.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "5b6b6dbde00c40d9cca9770d786e15c87e37429d1e9ab2522f7f0a6b32dfef0e",
+    "summary": {
+      "admission": "DEVELOPMENT_PLANNING_ONLY_NOT_AUTHORIZED",
+      "confirmatory": false,
+      "new_model_posts": 0,
+      "plan_sha256": "e8451b6e67ddaa6d56d8cb69b7149b8da25f2547035b89641c8979693b0630f9",
+      "status": "REUSE_PLAN_READY_ADMISSION_PENDING"
+    }
+  },
+  {
+    "archive": "T11_DJANGO_SIP_RMCSS_V21_20261126_SAFE_RESULT_75af02773ad1.zip",
+    "report_member": "REPORT.json",
+    "report_sha256": "baa7b7eb82ed2202874748004cd1d870bdd5bae966b5956b5aa59a7167701866",
+    "summary": {
+      "admission": "DEVELOPMENT_ONLY",
+      "billing_complete": false,
+      "confirmatory": false,
+      "ledger_sha256": "4f783581e0edc5f348e4b1c1f1944ab9c361eea317c9c8b44aa7ec2f591bb602",
+      "new_model_posts": 0,
+      "status": "SIP_RMCSS_COMPLETE_DEVELOPMENT_ONLY"
+    }
+  }
+]
