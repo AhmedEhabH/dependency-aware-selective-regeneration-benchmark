@@ -1,0 +1,57 @@
+{
+  "admission": "NOT_ADMITTED",
+  "assigned_new_tasks": 0,
+  "candidate_pool_count": 197,
+  "confirmatory": false,
+  "dispatch_authorized": false,
+  "entry_clipped_partition_count": 0,
+  "flagged_count": 30,
+  "gap_count": 3301,
+  "gap_counts": {
+    "nested_archive_not_opened": 901,
+    "nonregular_entry": 1,
+    "oversize_metadata": 2,
+    "reparse_skipped": 492,
+    "unsupported_archive": 1111,
+    "vendor_or_git_directory_excluded": 794
+  },
+  "limitations": [
+    "Metadata mentions are conservative flags, not proof of prior exposure. No match is not clearance.",
+    "Bounded V28 scanner: .git, vendor, reparse, unsupported/nested archives, oversized records and unreadable entries are omitted and reported.",
+    "No raw requests/responses, gold, hidden tests, or outcome-based screening. Identity catalog copies ignored only by prior exact pins.",
+    "WP2 plus named top-level research download files only; external drives, remote-only history, other downloads and model training exposure not covered.",
+    "No human review claimed; no tasks admitted or repairs authorized. Parent/reference and preservation qualification still required."
+  ],
+  "new_docker_runs": 0,
+  "new_model_posts": 0,
+  "no_detected_match_count": 167,
+  "partitions_scanned": 47,
+  "private_evidence_sha256": "347624f9150bdc1475935e236ceabfe4516e3a73764cf40ce5802652ac7812b6",
+  "provisional_queue_count": 20,
+  "queue_sha256": "1938e36a5eb54574006b02c4aca7e55a7c11c4e5a7ef939ec8a75a218c3b2e2a",
+  "remaining_unique_count": 167,
+  "scan_counts": {
+    "entries_seen": 2158869,
+    "exact_current_output_excluded": 1,
+    "known_catalog_copies_ignored": 63,
+    "metadata_bytes_read": 4636948143,
+    "nested_archive_not_opened": 901,
+    "nonregular_entry": 1,
+    "oversize_metadata": 2,
+    "records_read": 153561,
+    "reparse_skipped": 492,
+    "unsupported_archive": 1111,
+    "vendor_or_git_directory_excluded": 794,
+    "zip_archives_opened": 1757
+  },
+  "source_pins": {
+    "V16": "e901fa47046f4c197f92d0bd65bfa0482eff7b77196729cac25b1c294496690b",
+    "V27": "7ddcb6121334aaa7dba6fea8c3f5cde7acfa3eb32b9566ca306c6b66d9a2d289",
+    "V28": "d6984fc4968f7af1528b7e15cb70093508abbd60802d8c925e761dd38953890b",
+    "V43": "57c905c3d1382bd4060e311d68ffee5f85d1298ab0e73355f631291e8499c7c5"
+  },
+  "source_safe_zip_sha256": "be203f3b3360ad08107072bca809dace631ee60a56de414809d82a590fd4b9c5",
+  "status": "IDENTITY_SCREEN_COMPLETE_NOT_ADMITTED",
+  "verification": "Archive CRC and SHA256 checked; private evidence and local workspace not independently inspected.",
+  "wall_seconds": 3007.2347465999997
+}
