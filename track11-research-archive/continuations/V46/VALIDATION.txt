@@ -1,0 +1,11 @@
+V45 SHA256 and CRC PASS
+V45 public aggregate fields match source report PASS
+V44.1, V43, V42 SHA256 and CRC PASS
+V44.1 ledger rehash PASS
+54 unique receipt joins, 108 sealed slots, 18 paired tasks PASS
+Per-policy aggregate recomputation PASS
+Deterministic repeat PASS
+Tampered V45 ZIP rejected PASS
+New paid calls: 0
+New Docker runs: 0
+Raw local artifacts independently regraded: NO
