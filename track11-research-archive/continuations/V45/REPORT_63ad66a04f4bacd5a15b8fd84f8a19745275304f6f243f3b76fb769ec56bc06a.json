@@ -1,0 +1,94 @@
+{
+  "safe_result_sha256": "63ad66a04f4bacd5a15b8fd84f8a19745275304f6f243f3b76fb769ec56bc06a",
+  "execution_exit_code": 0,
+  "status": "V45_CLAUDE_54_EVALUATED_EXPLORATORY_ONLY",
+  "source_sha256": "a85f30ccf5133ed71a86ff1b954e0ddecea202989a03f0c7cd97facfc20ce8a6",
+  "source_ledger_sha256": "ad495c3e1fff4e808619c13d3fe66c03d776b9834c1be5cd3b9cae4f1c2a2258",
+  "assigned": 54,
+  "terminal_count": 54,
+  "graded_count": 43,
+  "summary": {
+    "HARD": {
+      "assigned": 18,
+      "assigned_success_rate": 0.4444444444444444,
+      "f2p_pass": 19,
+      "f2p_total_graded": 29,
+      "graded": 13,
+      "p2p_pass": 1055,
+      "p2p_total_graded": 1055,
+      "preservation_all_pass": 13,
+      "preservation_assigned": 16,
+      "preservation_graded": 13,
+      "resolved": 8,
+      "statuses": {
+        "EDIT_APPLY_FAILED": 1,
+        "NO_EDITS": 4,
+        "RESOLVED": 8,
+        "UNRESOLVED": 5
+      },
+      "terminal": 18
+    },
+    "NATIVE_LIKE": {
+      "assigned": 18,
+      "assigned_success_rate": 0.6666666666666666,
+      "f2p_pass": 27,
+      "f2p_total_graded": 33,
+      "graded": 15,
+      "p2p_pass": 1051,
+      "p2p_total_graded": 1051,
+      "preservation_all_pass": 13,
+      "preservation_assigned": 16,
+      "preservation_graded": 13,
+      "resolved": 12,
+      "statuses": {
+        "EDIT_APPLY_FAILED": 1,
+        "NO_EDITS": 2,
+        "RESOLVED": 12,
+        "UNRESOLVED": 3
+      },
+      "terminal": 18
+    },
+    "SOFT": {
+      "assigned": 18,
+      "assigned_success_rate": 0.6666666666666666,
+      "f2p_pass": 27,
+      "f2p_total_graded": 33,
+      "graded": 15,
+      "p2p_pass": 1051,
+      "p2p_total_graded": 1051,
+      "preservation_all_pass": 13,
+      "preservation_assigned": 16,
+      "preservation_graded": 13,
+      "resolved": 12,
+      "statuses": {
+        "EDIT_APPLY_FAILED": 1,
+        "NO_EDITS": 2,
+        "RESOLVED": 12,
+        "UNRESOLVED": 3
+      },
+      "terminal": 18
+    }
+  },
+  "checkpoint_reused": 0,
+  "stage_wall_seconds": 1181.3615407000034,
+  "stage_client_cpu_seconds": 7.890625,
+  "client_process_resources": {
+    "current_rss_bytes": 48467968,
+    "page_fault_count": 522166,
+    "peak_pagefile_bytes": 168697856,
+    "peak_rss_bytes": 162349056,
+    "provider_peak_ram_bytes": null,
+    "provider_peak_vram_bytes": null,
+    "scope": "client_process_lifetime_only"
+  },
+  "new_model_posts": 0,
+  "new_repair_posts": 0,
+  "new_embedding_posts": 0,
+  "new_sip_posts": 0,
+  "qwen_deferred": 54,
+  "admission": "EXPLORATORY_ONLY",
+  "confirmatory": false,
+  "human_review": "NOT_PERFORMED",
+  "native_unrestricted_implemented": false,
+  "preflight_verified": true
+}
