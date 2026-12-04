@@ -1,0 +1,61 @@
+Local tests: 11/11 PASS. V55 actual safe ZIP verified; synthetic request/response fixtures and mocked transport/schema. No live requests. Windows execution not verified.
+test_429_no_replay (__main__.Tests.test_429_no_replay) ... SIP_POST=1/19
+ok
+test_contract (__main__.Tests.test_contract) ... ok
+test_duplicate (__main__.Tests.test_duplicate) ... SIP_POST=1/19
+ACCEPTED=1/19 KNOWN_COST_USD=0.0000036
+SIP_POST=2/19
+ok
+test_guard (__main__.Tests.test_guard) ... ok
+test_map (__main__.Tests.test_map) ... ok
+test_no_fallback (__main__.Tests.test_no_fallback) ... ok
+test_price_stop (__main__.Tests.test_price_stop) ... SIP_POST=1/19
+ok
+test_schema_no_replay (__main__.Tests.test_schema_no_replay) ... SIP_POST=1/19
+ok
+test_source (__main__.Tests.test_source) ... ok
+test_success (__main__.Tests.test_success) ... SIP_POST=1/19
+ACCEPTED=1/19 KNOWN_COST_USD=0.0000036
+SIP_POST=2/19
+ACCEPTED=2/19 KNOWN_COST_USD=0.0000072
+SIP_POST=3/19
+ACCEPTED=3/19 KNOWN_COST_USD=0.0000108
+SIP_POST=4/19
+ACCEPTED=4/19 KNOWN_COST_USD=0.0000144
+SIP_POST=5/19
+ACCEPTED=5/19 KNOWN_COST_USD=0.0000180
+SIP_POST=6/19
+ACCEPTED=6/19 KNOWN_COST_USD=0.0000216
+SIP_POST=7/19
+ACCEPTED=7/19 KNOWN_COST_USD=0.0000252
+SIP_POST=8/19
+ACCEPTED=8/19 KNOWN_COST_USD=0.0000288
+SIP_POST=9/19
+ACCEPTED=9/19 KNOWN_COST_USD=0.0000324
+SIP_POST=10/19
+ACCEPTED=10/19 KNOWN_COST_USD=0.0000360
+SIP_POST=11/19
+ACCEPTED=11/19 KNOWN_COST_USD=0.0000396
+SIP_POST=12/19
+ACCEPTED=12/19 KNOWN_COST_USD=0.0000432
+SIP_POST=13/19
+ACCEPTED=13/19 KNOWN_COST_USD=0.0000468
+SIP_POST=14/19
+ACCEPTED=14/19 KNOWN_COST_USD=0.0000504
+SIP_POST=15/19
+ACCEPTED=15/19 KNOWN_COST_USD=0.0000540
+SIP_POST=16/19
+ACCEPTED=16/19 KNOWN_COST_USD=0.0000576
+SIP_POST=17/19
+ACCEPTED=17/19 KNOWN_COST_USD=0.0000612
+SIP_POST=18/19
+ACCEPTED=18/19 KNOWN_COST_USD=0.0000648
+SIP_POST=19/19
+ACCEPTED=19/19 KNOWN_COST_USD=0.0000684
+ok
+test_usage (__main__.Tests.test_usage) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.086s
+
+OK
