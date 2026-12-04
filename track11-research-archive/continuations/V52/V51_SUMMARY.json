@@ -1,0 +1,198 @@
+{
+  "admission": "NOT_ADMITTED",
+  "all_controls": {
+    "PARENT": {
+      "f2p_pass": 1,
+      "f2p_total": 30,
+      "p2p_pass": 1834,
+      "p2p_total": 1834
+    },
+    "REFERENCE": {
+      "f2p_pass": 30,
+      "f2p_total": 30,
+      "p2p_pass": 1834,
+      "p2p_total": 1834
+    }
+  },
+  "client_process_resources": {
+    "current_rss_bytes": 19062784,
+    "page_fault_count": 400370,
+    "peak_pagefile_bytes": 19238912,
+    "peak_rss_bytes": 27480064,
+    "provider_peak_ram_bytes": null,
+    "provider_peak_vram_bytes": null,
+    "scope": "client_process_lifetime_only"
+  },
+  "confirmatory": false,
+  "control_qualified_tasks": 19,
+  "counts": {
+    "CONTROL_MISMATCH": 1,
+    "CONTROL_QUALIFIED": 19
+  },
+  "human_semantic_review": "NOT_PERFORMED",
+  "input_source_sha256": "9c08c04b3c426a4eb7c7b03aa00aebd91693b365feb3aea9c2dfb2399174f8c8",
+  "mismatch_reason": "Parent F2P 1/3, reference F2P 3/3; both P2P 19/19; strict zero-parent-F2P requirement not met.",
+  "new_behavioral_test_runs": 40,
+  "new_image_pull_attempts": 20,
+  "new_model_posts": 0,
+  "qualified_controls": {
+    "PARENT": {
+      "f2p_pass": 0,
+      "f2p_total": 27,
+      "p2p_pass": 1815,
+      "p2p_total": 1815
+    },
+    "REFERENCE": {
+      "f2p_pass": 27,
+      "f2p_total": 27,
+      "p2p_pass": 1815,
+      "p2p_total": 1815
+    }
+  },
+  "replacements": 0,
+  "resource_summary": {
+    "GRADE": {
+      "docker_cpu_seconds": {
+        "max": 3.388348,
+        "mean": 2.7220538,
+        "median": 2.6937995,
+        "min": 2.347737,
+        "n_assigned": 20,
+        "n_observed": 20,
+        "p95_nearest_rank": 3.087299,
+        "stdev_sample": 0.31131889388579304,
+        "sum_observed": 54.441076
+      },
+      "docker_peak_ram_bytes": {
+        "max": 267153408,
+        "mean": 197315788.8,
+        "median": 197482496.0,
+        "min": 127377408,
+        "n_assigned": 20,
+        "n_observed": 20,
+        "p95_nearest_rank": 267104256,
+        "stdev_sample": 71409317.72501253,
+        "sum_observed": 3946315776
+      },
+      "host_client_cpu_seconds": {
+        "max": 0.015625,
+        "mean": 0.00703125,
+        "median": 0.0,
+        "min": 0.0,
+        "n_assigned": 20,
+        "n_observed": 20,
+        "p95_nearest_rank": 0.015625,
+        "stdev_sample": 0.007975277898969381,
+        "sum_observed": 0.140625
+      },
+      "wall_seconds": {
+        "max": 15.70269510000071,
+        "mean": 9.756975854999473,
+        "median": 9.710859250000794,
+        "min": 4.402742999998736,
+        "n_assigned": 20,
+        "n_observed": 20,
+        "p95_nearest_rank": 15.223781699998653,
+        "stdev_sample": 5.274068401565634,
+        "sum_observed": 195.13951709998946
+      }
+    },
+    "PARENT": {
+      "docker_cpu_seconds": {
+        "max": 48.274883,
+        "mean": 9.30647735,
+        "median": 6.8056295,
+        "min": 2.68818,
+        "n_assigned": 20,
+        "n_observed": 20,
+        "p95_nearest_rank": 32.262894,
+        "stdev_sample": 11.115769808311246,
+        "sum_observed": 186.129547
+      },
+      "docker_peak_ram_bytes": {
+        "max": 304910336,
+        "mean": 189382246.4,
+        "median": 178958336.0,
+        "min": 97894400,
+        "n_assigned": 20,
+        "n_observed": 20,
+        "p95_nearest_rank": 299180032,
+        "stdev_sample": 62640450.37942146,
+        "sum_observed": 3787644928
+      },
+      "host_client_cpu_seconds": {
+        "max": 0.03125,
+        "mean": 0.00859375,
+        "median": 0.0,
+        "min": 0.0,
+        "n_assigned": 20,
+        "n_observed": 20,
+        "p95_nearest_rank": 0.03125,
+        "stdev_sample": 0.010723949080519683,
+        "sum_observed": 0.171875
+      },
+      "wall_seconds": {
+        "max": 58.42844540000078,
+        "mean": 19.747197274999962,
+        "median": 16.677427149999858,
+        "min": 9.559959600002912,
+        "n_assigned": 20,
+        "n_observed": 20,
+        "p95_nearest_rank": 46.026181900000665,
+        "stdev_sample": 11.873359863599806,
+        "sum_observed": 394.94394549999924
+      }
+    },
+    "REFERENCE": {
+      "docker_cpu_seconds": {
+        "max": 45.342696,
+        "mean": 8.91491465,
+        "median": 6.515626,
+        "min": 2.59045,
+        "n_assigned": 20,
+        "n_observed": 20,
+        "p95_nearest_rank": 31.943964,
+        "stdev_sample": 10.608303220746906,
+        "sum_observed": 178.298293
+      },
+      "docker_peak_ram_bytes": {
+        "max": 248107008,
+        "mean": 152159436.8,
+        "median": 168835072.0,
+        "min": 75223040,
+        "n_assigned": 20,
+        "n_observed": 20,
+        "p95_nearest_rank": 245399552,
+        "stdev_sample": 61854574.02150981,
+        "sum_observed": 3043188736
+      },
+      "host_client_cpu_seconds": {
+        "max": 0.015625,
+        "mean": 0.00625,
+        "median": 0.0,
+        "min": 0.0,
+        "n_assigned": 20,
+        "n_observed": 20,
+        "p95_nearest_rank": 0.015625,
+        "stdev_sample": 0.007853510780469291,
+        "sum_observed": 0.125
+      },
+      "wall_seconds": {
+        "max": 48.31115790000331,
+        "mean": 15.39998877500002,
+        "median": 12.614997600001516,
+        "min": 8.585228999996616,
+        "n_assigned": 20,
+        "n_observed": 20,
+        "p95_nearest_rank": 41.842631899999105,
+        "stdev_sample": 10.479573321156922,
+        "sum_observed": 307.9997755000004
+      }
+    }
+  },
+  "source_sha256": "2206c1472ee8154193c6b42de6bd3ad8d0fccf2f85c27a232f6b7d1f12adfa0c",
+  "stage_client_cpu_seconds": 2.609375,
+  "stage_wall_seconds": 4498.0357914000015,
+  "status": "V51_CONTROLS_COMPLETE_NOT_ADMITTED",
+  "terminal_count": 20
+}
