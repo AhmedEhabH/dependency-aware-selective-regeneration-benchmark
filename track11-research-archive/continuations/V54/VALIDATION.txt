@@ -1,0 +1,2 @@
+V53 source ZIP SHA256 and CRC verified, one REPORT.json; 19 task rows and all 38 BM25 receipt exits checked. V53 implementation copied from exact prior kit and manifest pinned separately. V54 local tests: see test54.py; actual V53 report used for source pin test; simulated metadata/HTTP responses, not real API. No POSTs or Docker runs performed in packaging environment. Windows runner not executed here.
+9/9 V54 tests passed in local Python, including simulated 429 with no replay.

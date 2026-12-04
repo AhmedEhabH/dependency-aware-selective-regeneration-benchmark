@@ -1,0 +1,776 @@
+{
+  "adaptive_threshold": "1/3",
+  "admission_sha256": "ce29dcd302ddcaa349b28a0dba8c49422285e89c1e4769782ecf0909e45da713",
+  "billing_complete": false,
+  "cache_validation_seconds": 85.12194349999845,
+  "candidate_file_incidences": 15161,
+  "candidate_source_bytes": 85109417,
+  "client_cpu_seconds": 63.875,
+  "client_process_resources": {
+    "current_rss_bytes": 130691072,
+    "page_fault_count": 3183533,
+    "peak_pagefile_bytes": 615149568,
+    "peak_rss_bytes": 231211008,
+    "provider_peak_ram_bytes": null,
+    "provider_peak_vram_bytes": null,
+    "scope": "client_process_lifetime_only"
+  },
+  "confirmatory": false,
+  "dispatch_authorized": false,
+  "embedding_code_requests": 108,
+  "embedding_query_requests": 19,
+  "gold_read": false,
+  "graph_mode": "OFF",
+  "historical_embedding_estimate_usd": "0.01285794",
+  "historical_embedding_guard_usd": "0.01293954",
+  "historical_sip_guard_usd": "0.5305978",
+  "historical_sip_input_only_estimate_usd": "0.0740043",
+  "local_code_tokens": 1279550,
+  "local_query_tokens": 6244,
+  "new_behavioral_test_runs": 0,
+  "new_embedding_posts": 0,
+  "new_image_pulls": 0,
+  "new_model_posts": 0,
+  "new_repair_posts": 0,
+  "new_sip_posts": 0,
+  "private_evaluator_files_read": false,
+  "private_plan_sha256": "0bc63f73761f6e158028d2468367ac53a7b37dbc2fb95eb9b1fe9a0c9758bb93",
+  "protocol_sha256": "d426107ae950ddb6053754ffb6e98c6f9887bd76b5ae227b4f029e0613584c94",
+  "qualified": 19,
+  "repair_cost_estimate": null,
+  "repair_cost_status": "PENDING_DENSE_AND_SIP_RESULTS_AND_FINAL_R_S",
+  "repair_requests_per_model": 95,
+  "resource_measurement": "Host stage wall/CPU and process memory; Docker wall and cgroup-v2 CPU/RAM where exposed; no provider telemetry before execution.",
+  "roster_sha256": "04e88dacd175dce082f8eb1ce8fa281fbec07ec29c3c4bdaae995cb80af2dff1",
+  "selection_seal_sha256": "ef0170b03d2b04ba1fedf63f6f4d09a05aa175958beaf7463ce17dcabb88f804",
+  "selector_threshold": "0.20",
+  "sip_local_proxy_input_tokens": 246681,
+  "sip_requests": 19,
+  "status": "V53_SELECTION_INPUTS_SEALED_NOT_AUTHORIZED",
+  "tasks": [
+    {
+      "bm25_exported": 808,
+      "bm25_full_timing": {
+        "docker_cpu_seconds": 34.23648,
+        "docker_peak_ram_bytes": 41476096,
+        "exit": 0,
+        "image": "sha256:d992cc33ef83cacbc16291c1179a30f78520e437fceea3ae45e393d0d7068d33",
+        "network": "none",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "2a55949849d2934df794675a2a8d5fa31b16e6505222fac3c8fc670ae2b1b8d5",
+        "wall_seconds": 40.891086200001155
+      },
+      "bm25_top5_timing": {
+        "docker_cpu_seconds": 1.761759,
+        "docker_peak_ram_bytes": 53293056,
+        "exit": 0,
+        "image": "sha256:d992cc33ef83cacbc16291c1179a30f78520e437fceea3ae45e393d0d7068d33",
+        "network": "none",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "5bf1f0661addd213c7bc977e45718f47eba97fa3eaea9ef4768725adcf50739e",
+        "wall_seconds": 12.81028299999889
+      },
+      "cache_hits": 8962,
+      "candidate_files": 808,
+      "candidate_source_bytes": 4786748,
+      "client_cpu_seconds": 1.015625,
+      "missing_units": 85,
+      "nonexported": 0,
+      "ordinal": 1,
+      "trace_locators": [
+        "main:32:docs:direct",
+        "main:32:paths:direct",
+        "main:32:scores:tuple_1",
+        "main:32:top:direct"
+      ],
+      "unique_code_units": 9047,
+      "wall_seconds": 55.40605459999642
+    },
+    {
+      "bm25_exported": 791,
+      "bm25_full_timing": {
+        "docker_cpu_seconds": 26.534298,
+        "docker_peak_ram_bytes": 49238016,
+        "exit": 0,
+        "image": "sha256:d992cc33ef83cacbc16291c1179a30f78520e437fceea3ae45e393d0d7068d33",
+        "network": "none",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "e1871686b9a132bb91e9e9890f861546524c964f00cd66ffe90795966cf9b1d2",
+        "wall_seconds": 32.73205659999803
+      },
+      "bm25_top5_timing": {
+        "docker_cpu_seconds": 1.594959,
+        "docker_peak_ram_bytes": 46043136,
+        "exit": 0,
+        "image": "sha256:d992cc33ef83cacbc16291c1179a30f78520e437fceea3ae45e393d0d7068d33",
+        "network": "none",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "9e27eb4edc23ab6803f7d4defccb60c47494a4b58ad3f8836756a442dcd36cd4",
+        "wall_seconds": 8.474112799998693
+      },
+      "cache_hits": 8509,
+      "candidate_files": 791,
+      "candidate_source_bytes": 4358213,
+      "client_cpu_seconds": 0.78125,
+      "missing_units": 84,
+      "nonexported": 0,
+      "ordinal": 2,
+      "trace_locators": [
+        "main:32:docs:direct",
+        "main:32:paths:direct",
+        "main:32:scores:tuple_1",
+        "main:32:top:direct"
+      ],
+      "unique_code_units": 8593,
+      "wall_seconds": 42.57738859999881
+    },
+    {
+      "bm25_exported": 599,
+      "bm25_full_timing": {
+        "docker_cpu_seconds": 26.797449,
+        "docker_peak_ram_bytes": 42110976,
+        "exit": 0,
+        "image": "sha256:d992cc33ef83cacbc16291c1179a30f78520e437fceea3ae45e393d0d7068d33",
+        "network": "none",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "c3f46fbc4a46b5359c0417bf1d1a16ab301138517001e471a52c6b12dc4c5754",
+        "wall_seconds": 33.227833299999475
+      },
+      "bm25_top5_timing": {
+        "docker_cpu_seconds": 1.739943,
+        "docker_peak_ram_bytes": 39731200,
+        "exit": 0,
+        "image": "sha256:d992cc33ef83cacbc16291c1179a30f78520e437fceea3ae45e393d0d7068d33",
+        "network": "none",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "57c81c6888277acf8d06aa73cc990f3ac7edd0e2020e842faa3f8f51c19ab1df",
+        "wall_seconds": 8.85230710000178
+      },
+      "cache_hits": 8879,
+      "candidate_files": 804,
+      "candidate_source_bytes": 4536637,
+      "client_cpu_seconds": 0.796875,
+      "missing_units": 6,
+      "nonexported": 205,
+      "ordinal": 3,
+      "trace_locators": [
+        "main:32:docs:direct",
+        "main:32:paths:direct",
+        "main:32:scores:tuple_1"
+      ],
+      "unique_code_units": 8885,
+      "wall_seconds": 43.354365700000926
+    },
+    {
+      "bm25_exported": 807,
+      "bm25_full_timing": {
+        "docker_cpu_seconds": 33.985576,
+        "docker_peak_ram_bytes": 41693184,
+        "exit": 0,
+        "image": "sha256:d992cc33ef83cacbc16291c1179a30f78520e437fceea3ae45e393d0d7068d33",
+        "network": "none",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "d142da0cff3b3162e9706b7ef8fcd8e9b3aac307799c86557b594030e0adc73c",
+        "wall_seconds": 40.35212179999871
+      },
+      "bm25_top5_timing": {
+        "docker_cpu_seconds": 1.540503,
+        "docker_peak_ram_bytes": 39280640,
+        "exit": 0,
+        "image": "sha256:d992cc33ef83cacbc16291c1179a30f78520e437fceea3ae45e393d0d7068d33",
+        "network": "none",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "82fe6f21f30514a45aa1e0ed64fa5e7b51e0285ba6d6332fda8bb41b22f058d5",
+        "wall_seconds": 8.03209479999714
+      },
+      "cache_hits": 8927,
+      "candidate_files": 807,
+      "candidate_source_bytes": 4554157,
+      "client_cpu_seconds": 0.890625,
+      "missing_units": 18,
+      "nonexported": 0,
+      "ordinal": 4,
+      "trace_locators": [
+        "main:32:docs:direct",
+        "main:32:paths:direct",
+        "main:32:scores:tuple_1",
+        "main:32:top:direct"
+      ],
+      "unique_code_units": 8945,
+      "wall_seconds": 49.79969120000169
+    },
+    {
+      "bm25_exported": 662,
+      "bm25_full_timing": {
+        "docker_cpu_seconds": 25.635868,
+        "docker_peak_ram_bytes": 45494272,
+        "exit": 0,
+        "image": "sha256:d992cc33ef83cacbc16291c1179a30f78520e437fceea3ae45e393d0d7068d33",
+        "network": "none",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "b4db5e1cdfcd45e7a4e5ed93f65daca4235d86a7a7db3b88d36a09ba8b43a620",
+        "wall_seconds": 32.05494099999851
+      },
+      "bm25_top5_timing": {
+        "docker_cpu_seconds": 1.55215,
+        "docker_peak_ram_bytes": 43237376,
+        "exit": 0,
+        "image": "sha256:d992cc33ef83cacbc16291c1179a30f78520e437fceea3ae45e393d0d7068d33",
+        "network": "none",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "02294ea6dc6c5efc18d55607caf22555b08824aca16cf961b6130d5d2c8b2bc2",
+        "wall_seconds": 8.12742580000122
+      },
+      "cache_hits": 8692,
+      "candidate_files": 802,
+      "candidate_source_bytes": 4465341,
+      "client_cpu_seconds": 0.859375,
+      "missing_units": 25,
+      "nonexported": 140,
+      "ordinal": 5,
+      "trace_locators": [
+        "main:32:docs:direct",
+        "main:32:paths:direct",
+        "main:32:scores:tuple_1"
+      ],
+      "unique_code_units": 8717,
+      "wall_seconds": 41.54734749999989
+    },
+    {
+      "bm25_exported": 810,
+      "bm25_full_timing": {
+        "docker_cpu_seconds": 27.660496,
+        "docker_peak_ram_bytes": 38690816,
+        "exit": 0,
+        "image": "sha256:d992cc33ef83cacbc16291c1179a30f78520e437fceea3ae45e393d0d7068d33",
+        "network": "none",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "7d0c74d86899be19245580811fe1eeb243a694070feecc28e2115e1b62b445c4",
+        "wall_seconds": 33.87549179999769
+      },
+      "bm25_top5_timing": {
+        "docker_cpu_seconds": 1.570033,
+        "docker_peak_ram_bytes": 36564992,
+        "exit": 0,
+        "image": "sha256:d992cc33ef83cacbc16291c1179a30f78520e437fceea3ae45e393d0d7068d33",
+        "network": "none",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "65ba241a8e063f891e1512cae74e2fde40f6eb187dac83ca45b50d742b965c00",
+        "wall_seconds": 8.080877000000328
+      },
+      "cache_hits": 9007,
+      "candidate_files": 810,
+      "candidate_source_bytes": 4803380,
+      "client_cpu_seconds": 0.84375,
+      "missing_units": 61,
+      "nonexported": 0,
+      "ordinal": 6,
+      "trace_locators": [
+        "main:32:docs:direct",
+        "main:32:paths:direct",
+        "main:32:scores:tuple_1",
+        "main:32:top:direct"
+      ],
+      "unique_code_units": 9068,
+      "wall_seconds": 43.33322309999858
+    },
+    {
+      "bm25_exported": 799,
+      "bm25_full_timing": {
+        "docker_cpu_seconds": 27.39069,
+        "docker_peak_ram_bytes": 50548736,
+        "exit": 0,
+        "image": "sha256:d992cc33ef83cacbc16291c1179a30f78520e437fceea3ae45e393d0d7068d33",
+        "network": "none",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "e51c2c175ce17d51c550e1984bdcf326b69952dd6f194a7e66f6f09e6d9b9629",
+        "wall_seconds": 33.596340500000224
+      },
+      "bm25_top5_timing": {
+        "docker_cpu_seconds": 1.534396,
+        "docker_peak_ram_bytes": 47874048,
+        "exit": 0,
+        "image": "sha256:d992cc33ef83cacbc16291c1179a30f78520e437fceea3ae45e393d0d7068d33",
+        "network": "none",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "d4f53d6b2eb07c33012e00602ebd7644d2e7648e5b6f7bbd2ab94c8c100fa849",
+        "wall_seconds": 7.884287000000768
+      },
+      "cache_hits": 8525,
+      "candidate_files": 799,
+      "candidate_source_bytes": 4402284,
+      "client_cpu_seconds": 0.8125,
+      "missing_units": 98,
+      "nonexported": 0,
+      "ordinal": 7,
+      "trace_locators": [
+        "main:32:docs:direct",
+        "main:32:paths:direct",
+        "main:32:scores:tuple_1",
+        "main:32:top:direct"
+      ],
+      "unique_code_units": 8623,
+      "wall_seconds": 42.838593699998455
+    },
+    {
+      "bm25_exported": 320,
+      "bm25_full_timing": {
+        "docker_cpu_seconds": 24.391806,
+        "docker_peak_ram_bytes": 43376640,
+        "exit": 0,
+        "image": "sha256:d992cc33ef83cacbc16291c1179a30f78520e437fceea3ae45e393d0d7068d33",
+        "network": "none",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "303a651eaa9fc175eb27d80fe801cdf38548a6b2cffb6eb0378a4d7a174c1b43",
+        "wall_seconds": 30.57583169999998
+      },
+      "bm25_top5_timing": {
+        "docker_cpu_seconds": 1.504339,
+        "docker_peak_ram_bytes": 40906752,
+        "exit": 0,
+        "image": "sha256:d992cc33ef83cacbc16291c1179a30f78520e437fceea3ae45e393d0d7068d33",
+        "network": "none",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "c010e4bda137b5177b20c4599c46d1d4861e6de613a4f589cadc0826517f2221",
+        "wall_seconds": 7.965861999997287
+      },
+      "cache_hits": 8771,
+      "candidate_files": 802,
+      "candidate_source_bytes": 4489588,
+      "client_cpu_seconds": 0.78125,
+      "missing_units": 3,
+      "nonexported": 482,
+      "ordinal": 8,
+      "trace_locators": [
+        "main:32:docs:direct",
+        "main:32:paths:direct",
+        "main:32:scores:tuple_1"
+      ],
+      "unique_code_units": 8774,
+      "wall_seconds": 39.85826449999877
+    },
+    {
+      "bm25_exported": 777,
+      "bm25_full_timing": {
+        "docker_cpu_seconds": 25.573526,
+        "docker_peak_ram_bytes": 49082368,
+        "exit": 0,
+        "image": "sha256:d992cc33ef83cacbc16291c1179a30f78520e437fceea3ae45e393d0d7068d33",
+        "network": "none",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "c11eea1f963b0452a12d3b273b66185553947feb5c03a8fdaf2ee2b7617ecd4f",
+        "wall_seconds": 31.45801179999762
+      },
+      "bm25_top5_timing": {
+        "docker_cpu_seconds": 1.566245,
+        "docker_peak_ram_bytes": 46616576,
+        "exit": 0,
+        "image": "sha256:d992cc33ef83cacbc16291c1179a30f78520e437fceea3ae45e393d0d7068d33",
+        "network": "none",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "fec063e7fa2c151487e5c99adcbefd07543ca28034864061cc36437460f23af3",
+        "wall_seconds": 8.106431700001849
+      },
+      "cache_hits": 8432,
+      "candidate_files": 777,
+      "candidate_source_bytes": 4274181,
+      "client_cpu_seconds": 0.78125,
+      "missing_units": 37,
+      "nonexported": 0,
+      "ordinal": 9,
+      "trace_locators": [
+        "main:32:docs:direct",
+        "main:32:paths:direct",
+        "main:32:scores:tuple_1",
+        "main:32:top:direct"
+      ],
+      "unique_code_units": 8469,
+      "wall_seconds": 40.83705069999996
+    },
+    {
+      "bm25_exported": 775,
+      "bm25_full_timing": {
+        "docker_cpu_seconds": 25.678175,
+        "docker_peak_ram_bytes": 48934912,
+        "exit": 0,
+        "image": "sha256:d992cc33ef83cacbc16291c1179a30f78520e437fceea3ae45e393d0d7068d33",
+        "network": "none",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "6d3a563892e6a3c4c66c9786c6163ea56b19e8975bb6f0294519f6375706cb5b",
+        "wall_seconds": 31.621826200000214
+      },
+      "bm25_top5_timing": {
+        "docker_cpu_seconds": 1.484458,
+        "docker_peak_ram_bytes": 46317568,
+        "exit": 0,
+        "image": "sha256:d992cc33ef83cacbc16291c1179a30f78520e437fceea3ae45e393d0d7068d33",
+        "network": "none",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "e1b6461f1a38fa587c297661b661672c5e55d6912fc9910cff12836cd54de58c",
+        "wall_seconds": 7.642968100000871
+      },
+      "cache_hits": 8415,
+      "candidate_files": 775,
+      "candidate_source_bytes": 4249562,
+      "client_cpu_seconds": 0.765625,
+      "missing_units": 0,
+      "nonexported": 0,
+      "ordinal": 10,
+      "trace_locators": [
+        "main:32:docs:direct",
+        "main:32:paths:direct",
+        "main:32:scores:tuple_1",
+        "main:32:top:direct"
+      ],
+      "unique_code_units": 8415,
+      "wall_seconds": 40.514124600002106
+    },
+    {
+      "bm25_exported": 799,
+      "bm25_full_timing": {
+        "docker_cpu_seconds": 30.726441,
+        "docker_peak_ram_bytes": 50204672,
+        "exit": 0,
+        "image": "sha256:d992cc33ef83cacbc16291c1179a30f78520e437fceea3ae45e393d0d7068d33",
+        "network": "none",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "7a28ff1c2915500404b8fa7023ea70e7fd557854d8aaaf090f07ef53e9528a5d",
+        "wall_seconds": 36.98385959999723
+      },
+      "bm25_top5_timing": {
+        "docker_cpu_seconds": 1.495642,
+        "docker_peak_ram_bytes": 47808512,
+        "exit": 0,
+        "image": "sha256:d992cc33ef83cacbc16291c1179a30f78520e437fceea3ae45e393d0d7068d33",
+        "network": "none",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "4cfd1a766ecdf8799d78b7f56c3e92cca1c712ba1105c48557e69ce9bb48872b",
+        "wall_seconds": 7.936150999998063
+      },
+      "cache_hits": 8512,
+      "candidate_files": 799,
+      "candidate_source_bytes": 4399145,
+      "client_cpu_seconds": 0.796875,
+      "missing_units": 106,
+      "nonexported": 0,
+      "ordinal": 11,
+      "trace_locators": [
+        "main:32:docs:direct",
+        "main:32:paths:direct",
+        "main:32:scores:tuple_1",
+        "main:32:top:direct"
+      ],
+      "unique_code_units": 8618,
+      "wall_seconds": 46.167312100002164
+    },
+    {
+      "bm25_exported": 807,
+      "bm25_full_timing": {
+        "docker_cpu_seconds": 27.637428,
+        "docker_peak_ram_bytes": 42307584,
+        "exit": 0,
+        "image": "sha256:d992cc33ef83cacbc16291c1179a30f78520e437fceea3ae45e393d0d7068d33",
+        "network": "none",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "454b80404f218c39460082e6fd1dc671fe8128fbd85e9b588dac99fd1df5c0ae",
+        "wall_seconds": 33.948847300001944
+      },
+      "bm25_top5_timing": {
+        "docker_cpu_seconds": 1.569278,
+        "docker_peak_ram_bytes": 39768064,
+        "exit": 0,
+        "image": "sha256:d992cc33ef83cacbc16291c1179a30f78520e437fceea3ae45e393d0d7068d33",
+        "network": "none",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "f0f0e1dd7bcad7820221a2bec0fc21611045790230a2219018f615e39c876d5d",
+        "wall_seconds": 8.094662700001209
+      },
+      "cache_hits": 8949,
+      "candidate_files": 807,
+      "candidate_source_bytes": 4568614,
+      "client_cpu_seconds": 0.953125,
+      "missing_units": 6,
+      "nonexported": 0,
+      "ordinal": 12,
+      "trace_locators": [
+        "main:32:docs:direct",
+        "main:32:paths:direct",
+        "main:32:scores:tuple_1",
+        "main:32:top:direct"
+      ],
+      "unique_code_units": 8955,
+      "wall_seconds": 43.480622300001414
+    },
+    {
+      "bm25_exported": 802,
+      "bm25_full_timing": {
+        "docker_cpu_seconds": 31.879583,
+        "docker_peak_ram_bytes": 43765760,
+        "exit": 0,
+        "image": "sha256:d992cc33ef83cacbc16291c1179a30f78520e437fceea3ae45e393d0d7068d33",
+        "network": "none",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "aa0a655d93a60417fd799447b7ef27b9e8bdff18a892b14676b90f51f665117b",
+        "wall_seconds": 38.42415739999706
+      },
+      "bm25_top5_timing": {
+        "docker_cpu_seconds": 1.622696,
+        "docker_peak_ram_bytes": 40931328,
+        "exit": 0,
+        "image": "sha256:d992cc33ef83cacbc16291c1179a30f78520e437fceea3ae45e393d0d7068d33",
+        "network": "none",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "119b0130986177893500e2e43373cc8551617384d2b04559b59c7af816fb18e0",
+        "wall_seconds": 7.945746800000052
+      },
+      "cache_hits": 8704,
+      "candidate_files": 802,
+      "candidate_source_bytes": 4455774,
+      "client_cpu_seconds": 0.875,
+      "missing_units": 4,
+      "nonexported": 0,
+      "ordinal": 13,
+      "trace_locators": [
+        "main:32:docs:direct",
+        "main:32:paths:direct",
+        "main:32:scores:tuple_1",
+        "main:32:top:direct"
+      ],
+      "unique_code_units": 8708,
+      "wall_seconds": 47.71015199999965
+    },
+    {
+      "bm25_exported": 812,
+      "bm25_full_timing": {
+        "docker_cpu_seconds": 28.177778,
+        "docker_peak_ram_bytes": 40648704,
+        "exit": 0,
+        "image": "sha256:d992cc33ef83cacbc16291c1179a30f78520e437fceea3ae45e393d0d7068d33",
+        "network": "none",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "ce0407a6b761f0e9ccf2e6d88a90966ebd7b8a128538e471b6a2712b41886dd6",
+        "wall_seconds": 34.54003919999741
+      },
+      "bm25_top5_timing": {
+        "docker_cpu_seconds": 1.665478,
+        "docker_peak_ram_bytes": 37814272,
+        "exit": 0,
+        "image": "sha256:d992cc33ef83cacbc16291c1179a30f78520e437fceea3ae45e393d0d7068d33",
+        "network": "none",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "a488f5b40f0a9933a9604885cdb246e979444966c4b9e4c07f28cdd4cbc6befd",
+        "wall_seconds": 8.468376000000717
+      },
+      "cache_hits": 9040,
+      "candidate_files": 812,
+      "candidate_source_bytes": 4813784,
+      "client_cpu_seconds": 0.984375,
+      "missing_units": 49,
+      "nonexported": 0,
+      "ordinal": 14,
+      "trace_locators": [
+        "main:32:docs:direct",
+        "main:32:paths:direct",
+        "main:32:scores:tuple_1",
+        "main:32:top:direct"
+      ],
+      "unique_code_units": 9089,
+      "wall_seconds": 44.55229680000048
+    },
+    {
+      "bm25_exported": 800,
+      "bm25_full_timing": {
+        "docker_cpu_seconds": 25.850958,
+        "docker_peak_ram_bytes": 43421696,
+        "exit": 0,
+        "image": "sha256:d992cc33ef83cacbc16291c1179a30f78520e437fceea3ae45e393d0d7068d33",
+        "network": "none",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "e2c3e9c51155dc76f8374b0b9fdd94e0d920486b39f2ba24fc34672fad37bf4c",
+        "wall_seconds": 32.21179330000086
+      },
+      "bm25_top5_timing": {
+        "docker_cpu_seconds": 1.582537,
+        "docker_peak_ram_bytes": 41238528,
+        "exit": 0,
+        "image": "sha256:d992cc33ef83cacbc16291c1179a30f78520e437fceea3ae45e393d0d7068d33",
+        "network": "none",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "2ae50a3216f92bdaae471c1454469c5412e70861ffae909dbff47c4a04161394",
+        "wall_seconds": 8.237572399997589
+      },
+      "cache_hits": 8689,
+      "candidate_files": 800,
+      "candidate_source_bytes": 4452093,
+      "client_cpu_seconds": 0.984375,
+      "missing_units": 5,
+      "nonexported": 0,
+      "ordinal": 15,
+      "trace_locators": [
+        "main:32:docs:direct",
+        "main:32:paths:direct",
+        "main:32:scores:tuple_1",
+        "main:32:top:direct"
+      ],
+      "unique_code_units": 8694,
+      "wall_seconds": 41.916375299999345
+    },
+    {
+      "bm25_exported": 769,
+      "bm25_full_timing": {
+        "docker_cpu_seconds": 24.462912,
+        "docker_peak_ram_bytes": 47517696,
+        "exit": 0,
+        "image": "sha256:d992cc33ef83cacbc16291c1179a30f78520e437fceea3ae45e393d0d7068d33",
+        "network": "none",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "5a942c9af66f97ebb195f2e9a6957ed913c04f360eb0951a9f8bd3af9aaddba7",
+        "wall_seconds": 30.581242300002486
+      },
+      "bm25_top5_timing": {
+        "docker_cpu_seconds": 1.555067,
+        "docker_peak_ram_bytes": 45133824,
+        "exit": 0,
+        "image": "sha256:d992cc33ef83cacbc16291c1179a30f78520e437fceea3ae45e393d0d7068d33",
+        "network": "none",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "33985cf661c8112fcdc320dc29e998ddbccbc39b02143e9ac596d35922c144c7",
+        "wall_seconds": 8.132347599999775
+      },
+      "cache_hits": 8260,
+      "candidate_files": 769,
+      "candidate_source_bytes": 4159777,
+      "client_cpu_seconds": 0.78125,
+      "missing_units": 4,
+      "nonexported": 0,
+      "ordinal": 16,
+      "trace_locators": [
+        "main:32:docs:direct",
+        "main:32:paths:direct",
+        "main:32:scores:tuple_1",
+        "main:32:top:direct"
+      ],
+      "unique_code_units": 8264,
+      "wall_seconds": 40.09803099999772
+    },
+    {
+      "bm25_exported": 804,
+      "bm25_full_timing": {
+        "docker_cpu_seconds": 27.93578,
+        "docker_peak_ram_bytes": 42520576,
+        "exit": 0,
+        "image": "sha256:d992cc33ef83cacbc16291c1179a30f78520e437fceea3ae45e393d0d7068d33",
+        "network": "none",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "106fd2aceedd1cf558a386f34f6ce5b008e6cf07b6e8fb220e27e9fbe6d5d293",
+        "wall_seconds": 34.73267510000005
+      },
+      "bm25_top5_timing": {
+        "docker_cpu_seconds": 1.650691,
+        "docker_peak_ram_bytes": 39936000,
+        "exit": 0,
+        "image": "sha256:d992cc33ef83cacbc16291c1179a30f78520e437fceea3ae45e393d0d7068d33",
+        "network": "none",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "32d580588d9a5d2032c226687b6071ca274f1d51e3026e8ac0721b67df6ef3d2",
+        "wall_seconds": 8.363339700001234
+      },
+      "cache_hits": 8845,
+      "candidate_files": 804,
+      "candidate_source_bytes": 4531155,
+      "client_cpu_seconds": 0.859375,
+      "missing_units": 23,
+      "nonexported": 0,
+      "ordinal": 17,
+      "trace_locators": [
+        "main:32:docs:direct",
+        "main:32:paths:direct",
+        "main:32:scores:tuple_1",
+        "main:32:top:direct"
+      ],
+      "unique_code_units": 8868,
+      "wall_seconds": 44.49061799999981
+    },
+    {
+      "bm25_exported": 791,
+      "bm25_full_timing": {
+        "docker_cpu_seconds": 27.254964,
+        "docker_peak_ram_bytes": 48955392,
+        "exit": 0,
+        "image": "sha256:d992cc33ef83cacbc16291c1179a30f78520e437fceea3ae45e393d0d7068d33",
+        "network": "none",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "40f8647d287a8c6cce02460b8d6cef4a7f459ac24c1eb3a6eaf86f2f774d7f35",
+        "wall_seconds": 33.44767280000087
+      },
+      "bm25_top5_timing": {
+        "docker_cpu_seconds": 1.514037,
+        "docker_peak_ram_bytes": 46735360,
+        "exit": 0,
+        "image": "sha256:d992cc33ef83cacbc16291c1179a30f78520e437fceea3ae45e393d0d7068d33",
+        "network": "none",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "4f98766fcc299050fdc1d4ac672db1fd8a0733fbf3a02255f75d72d8d911c7d2",
+        "wall_seconds": 7.970002000001841
+      },
+      "cache_hits": 8527,
+      "candidate_files": 791,
+      "candidate_source_bytes": 4353210,
+      "client_cpu_seconds": 0.875,
+      "missing_units": 56,
+      "nonexported": 0,
+      "ordinal": 18,
+      "trace_locators": [
+        "main:32:docs:direct",
+        "main:32:paths:direct",
+        "main:32:scores:tuple_1",
+        "main:32:top:direct"
+      ],
+      "unique_code_units": 8583,
+      "wall_seconds": 42.79592109999794
+    },
+    {
+      "bm25_exported": 802,
+      "bm25_full_timing": {
+        "docker_cpu_seconds": 25.90321,
+        "docker_peak_ram_bytes": 43479040,
+        "exit": 0,
+        "image": "sha256:d992cc33ef83cacbc16291c1179a30f78520e437fceea3ae45e393d0d7068d33",
+        "network": "none",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "adaec63562bf8e209afa1bfb99b03688dec2ef83670b48199fe016e8c636bac3",
+        "wall_seconds": 31.98775690000184
+      },
+      "bm25_top5_timing": {
+        "docker_cpu_seconds": 1.552728,
+        "docker_peak_ram_bytes": 41336832,
+        "exit": 0,
+        "image": "sha256:d992cc33ef83cacbc16291c1179a30f78520e437fceea3ae45e393d0d7068d33",
+        "network": "none",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_sha256": "1e78a03c80289405548c9d7e2b977c65a77a803593fd77f41770f1a90cf3ac6e",
+        "wall_seconds": 7.960490800000116
+      },
+      "cache_hits": 8704,
+      "candidate_files": 802,
+      "candidate_source_bytes": 4455774,
+      "client_cpu_seconds": 0.875,
+      "missing_units": 4,
+      "nonexported": 0,
+      "ordinal": 19,
+      "trace_locators": [
+        "main:32:docs:direct",
+        "main:32:paths:direct",
+        "main:32:scores:tuple_1",
+        "main:32:top:direct"
+      ],
+      "unique_code_units": 8708,
+      "wall_seconds": 41.32683990000078
+    }
+  ],
+  "unique_cache_hits": 19471,
+  "unique_code_units": 19962,
+  "unique_missing_code_units": 491,
+  "verified_previous_code_units": 19982,
+  "wall_seconds": 950.984550600002
+}
