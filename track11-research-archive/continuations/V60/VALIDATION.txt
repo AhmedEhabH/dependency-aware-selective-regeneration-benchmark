@@ -1,0 +1,26 @@
+V60 authoring validation (Linux; original V58 safe report and original V59 code; synthetic wrapper/endpoint fixtures).
+No V59 safe ZIP here, no historical parser runtime here, no real cohort reseal, no Windows/pwsh test, no live endpoint GET, no model POST.
+
+test_adaptive_same_bytes (__main__.Tests.test_adaptive_same_bytes) ... ok
+test_amend (__main__.Tests.test_amend) ... ok
+test_drift (__main__.Tests.test_drift) ... ok
+test_duplicate_marker (__main__.Tests.test_duplicate_marker) ... ok
+test_endpoint (__main__.Tests.test_endpoint) ... ok
+test_endpoint_context (__main__.Tests.test_endpoint_context) ... ok
+test_endpoint_parameters (__main__.Tests.test_endpoint_parameters) ... ok
+test_endpoint_price (__main__.Tests.test_endpoint_price) ... ok
+test_endpoint_unavailable (__main__.Tests.test_endpoint_unavailable) ... ok
+test_exclusive (__main__.Tests.test_exclusive) ... ok
+test_gate_allow (__main__.Tests.test_gate_allow) ... ok
+test_gate_atomic (__main__.Tests.test_gate_atomic) ... ok
+test_log_aggregate (__main__.Tests.test_log_aggregate) ... ok
+test_no_mutation (__main__.Tests.test_no_mutation) ... ok
+test_offline (__main__.Tests.test_offline) ... ok
+test_original_v58 (__main__.Tests.test_original_v58) ... ok
+test_price (__main__.Tests.test_price) ... ok
+test_route (__main__.Tests.test_route) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.006s
+
+OK

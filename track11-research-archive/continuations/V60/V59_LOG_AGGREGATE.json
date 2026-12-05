@@ -1,0 +1,76 @@
+{
+  "by_arm": {
+    "ADAPTIVE_COMPACT": {
+      "context_blocked": 0,
+      "historical_byte_guard_usd": "1.6170499",
+      "historical_proxy_input_usd": "0.2650719",
+      "historical_proxy_plus_max_output_usd": "0.5763679",
+      "max_proxy_screen_prompt_tokens": 211630,
+      "proxy_input_tokens": 883573,
+      "read_files": 132,
+      "read_source_bytes": 4279075,
+      "requests": 19,
+      "write_files": 132
+    },
+    "HARD_COMMON": {
+      "context_blocked": 0,
+      "historical_byte_guard_usd": "1.8329242",
+      "historical_proxy_input_usd": "0.3092733",
+      "historical_proxy_plus_max_output_usd": "0.6205693",
+      "max_proxy_screen_prompt_tokens": 211524,
+      "proxy_input_tokens": 1030911,
+      "read_files": 156,
+      "read_source_bytes": 5000425,
+      "requests": 19,
+      "write_files": 37
+    },
+    "HARD_COMPACT": {
+      "context_blocked": 0,
+      "historical_byte_guard_usd": "0.7058947",
+      "historical_proxy_input_usd": "0.0795834",
+      "historical_proxy_plus_max_output_usd": "0.3908794",
+      "max_proxy_screen_prompt_tokens": 95882,
+      "proxy_input_tokens": 265278,
+      "read_files": 37,
+      "read_source_bytes": 1251371,
+      "requests": 19,
+      "write_files": 37
+    },
+    "NATIVE_LIKE": {
+      "context_blocked": 0,
+      "historical_byte_guard_usd": "1.8339742",
+      "historical_proxy_input_usd": "0.3095277",
+      "historical_proxy_plus_max_output_usd": "0.6208237",
+      "max_proxy_screen_prompt_tokens": 211606,
+      "proxy_input_tokens": 1031759,
+      "read_files": 156,
+      "read_source_bytes": 5000425,
+      "requests": 19,
+      "write_files": 156
+    },
+    "SOFT": {
+      "context_blocked": 0,
+      "historical_byte_guard_usd": "1.8342379",
+      "historical_proxy_input_usd": "0.3096024",
+      "historical_proxy_plus_max_output_usd": "0.6208984",
+      "max_proxy_screen_prompt_tokens": 211630,
+      "proxy_input_tokens": 1032008,
+      "read_files": 156,
+      "read_source_bytes": 5000425,
+      "requests": 19,
+      "write_files": 156
+    }
+  },
+  "total": {
+    "context_blocked": 0,
+    "historical_byte_guard_usd": "7.8240809",
+    "historical_proxy_input_usd": "1.2730587",
+    "historical_proxy_plus_max_output_usd": "2.8295387",
+    "max_proxy_screen_prompt_tokens": 211630,
+    "proxy_input_tokens": 4243529,
+    "read_files": 637,
+    "read_source_bytes": 20531721,
+    "requests": 95,
+    "write_files": 518
+  }
+}
